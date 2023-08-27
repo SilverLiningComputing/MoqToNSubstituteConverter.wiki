@@ -1,4 +1,4 @@
-# Welcome to the MoqToNSubstituteConverter wiki!
+# MoqToNSubstituteConverter wiki
 ## A console application to convert Moq in unit tests to NSubstitute
 
 ### This project only has replacement code for the following:
