@@ -2,7 +2,7 @@ In Moq, you could use .Protected to mock protected members. Here is a helper met
 
 A helper method written for Moq that returns an HttpClient where the HttpMessageHandler is mocked to return a specific message and status code in unit testing an API.
 
-Using Moq:
+### Using Moq:
 ```csharp
 using Moq;
 using Moq.Protected;
@@ -52,7 +52,7 @@ namespace MoqToNSubstitute.Tests.Helpers
 }
 ```
 
-Without Moq:
+### Without Moq:
 ```csharp
 using System.Net;
 
