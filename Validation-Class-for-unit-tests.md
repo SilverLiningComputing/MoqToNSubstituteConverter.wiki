@@ -38,7 +38,7 @@ namespace MoqToNSubstitute.Tests.Helpers
 }
 ```
 
-### To use with NSubstitute:
+### Use with NSubstitute:
 ```csharp
 _codeTransformation.Received(1).Modify(Arg.Is<CodeSyntax>(p => Validation.Validate(_substitutions, p)));
 ```
