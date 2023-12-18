@@ -23,13 +23,14 @@ namespace MoqToNSubstitute.Tests.Helpers
                 var expectedValue = property.GetValue(expected);
                 var actualValue = property.GetValue(actual);
 
-                if (expectedValue != null && !expectedValue.GetType().IsValueType)
+                // We need to check the type against value type and string because string is reference type
+                if (expectedValue == null || expectedValue.GetType().IsValueType || expectedValue is string)
                 {
-                    Validate(expectedValue, actualValue);
+                    Assert.AreEqual(expectedValue, actualValue);
                 }
                 else
                 {
-                    Assert.AreEqual(expectedValue, actualValue);
+                    Validate(expectedValue, actualValue);
                 }
             }
             return true;
